@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Updates — yuanframes</title>
+  <meta name="description" content="A little update from time to time — new photographs, notes and small additions to yuanframes." />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <link rel="canonical" href="https://your-domain.com/updates.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Updates — yuanframes" />
+  <meta property="og:description" content="A little update from time to time." />
+  <meta property="og:url" content="https://your-domain.com/updates.html" />
+  <meta property="og:image" content="https://your-domain.com/assets/images/hero.webp" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Updates — yuanframes" />
+  <meta name="twitter:description" content="A little update from time to time." />
+  <meta name="twitter:image" content="https://your-domain.com/assets/images/hero.webp" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("yuanframes-theme");
+        document.documentElement.dataset.theme = stored === "light" ? "light" : "dark";
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-updates">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="index.html" aria-label="yuanframes home">yuanframes</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html#about">About</a>
+      <a href="updates.html" aria-current="page">Updates</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" class="updates-main">
+    <header class="page-header">
+      <div class="container">
+        <h1 class="page-title">Updates</h1>
+        <p class="page-subtitle">A little update from time to time.</p>
+      </div>
+    </header>
+
+    <section class="updates-section" aria-labelledby="updates-heading">
+      <div class="container">
+        <h2 class="sr-only" id="updates-heading">Update entries</h2>
+        <div class="updates-list" id="updates-list" aria-live="polite" aria-busy="true">
+          <p class="updates-status">Loading updates…</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer-brand">yuanframes</span>
+      <span class="footer-copy">© <span id="year">2026</span> Yuan</span>
+    </div>
+  </footer>
+
+  <noscript>
+    <p style="position: fixed; bottom: 1rem; left: 1rem; right: 1rem; text-align: center; font-size: 0.85rem; color: #938d83;">
+      Updates require JavaScript to display.
+    </p>
+  </noscript>
+
+  <script>
+    (function () {
+      setTimeout(function () {
+        var el = document.getElementById("updates-list");
+        if (el && el.getAttribute("aria-busy") === "true") {
+          el.innerHTML = '<p class="updates-status">Unable to load updates right now. Please try again later.</p>';
+          el.setAttribute("aria-busy", "false");
+        }
+      }, 12000);
+    })();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/updates.js"></script>
+</body>
+</html>

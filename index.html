@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>yuanframes — Photography</title>
+  <meta name="description" content="Personal photography by Yuan — drone, aerial, landscapes, nature, places and everyday moments." />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <link rel="canonical" href="https://your-domain.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="yuanframes — Photography" />
+  <meta property="og:description" content="Personal photography by Yuan — drone, aerial, landscapes, nature, places and everyday moments." />
+  <meta property="og:url" content="https://your-domain.com/" />
+  <meta property="og:image" content="https://your-domain.com/assets/images/hero.webp" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="yuanframes — Photography" />
+  <meta name="twitter:description" content="Personal photography by Yuan — drone, aerial, landscapes, nature, places and everyday moments." />
+  <meta name="twitter:image" content="https://your-domain.com/assets/images/hero.webp" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.simpleicons.org" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("yuanframes-theme");
+        document.documentElement.dataset.theme = stored === "light" ? "light" : "dark";
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+      try {
+        if ("IntersectionObserver" in window &&
+            !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          document.documentElement.classList.add("js-ready");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="index.html" aria-label="yuanframes home">yuanframes</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="updates.html">Updates</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <img
+        class="hero-img"
+        src="assets/images/hero.webp"
+        alt="Sunrise over a coastal landscape with mist, rocky shoreline, and green vegetation"
+        width="2400"
+        height="1600"
+        fetchpriority="high"
+        decoding="async"
+        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=2400&amp;q=80'"
+      />
+      <div class="hero-cue" aria-hidden="true"><span></span></div>
+    </section>
+
+    <section class="headline-section" aria-labelledby="headline-title">
+      <div class="container">
+        <h1 class="headline" id="headline-title">
+          <span class="headline-visual">Views from above, and everything in between.</span>
+        </h1>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-label="About">
+      <div class="container">
+        <p class="about-copy">Hi, I'm Yuan. Just here to share some photos.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="gallery-heading">
+      <h2 class="sr-only" id="gallery-heading">Photographs</h2>
+      <div class="container">
+        <div class="gallery" id="gallery">
+          <figure class="gallery-item">
+            <img
+              src="assets/images/photo-01.webp"
+              alt="Aerial view of a town beneath a pink and purple twilight sky"
+              width="1600" height="1067"
+              loading="lazy" decoding="async"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=80'"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="assets/images/photo-02.webp"
+              alt="A quiet corridor with sunlight entering through tall glass doors"
+              width="1000" height="1500"
+              loading="lazy" decoding="async"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&amp;fit=crop&amp;w=1000&amp;h=1500&amp;q=80'"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="assets/images/photo-03.webp"
+              alt="Aerial view of farmland beneath a glowing orange sunset sky"
+              width="1600" height="900"
+              loading="lazy" decoding="async"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=80'"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="assets/images/photo-04.webp"
+              alt="Orange sunset clouds above treetops and a distant landscape"
+              width="1200" height="1500"
+              loading="lazy" decoding="async"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&amp;fit=crop&amp;w=1200&amp;h=1500&amp;q=80'"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="assets/images/photo-05.webp"
+              alt="Sunlight filtering through dense green tree branches."
+              width="1400" height="1400"
+              loading="lazy" decoding="async"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=1400&amp;h=1400&amp;q=80'"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="assets/images/photo-06.webp"
+              alt="Sunset over a coastline with a small rocky island and green vegetation"
+              width="1200" height="1600"
+              loading="lazy" decoding="async"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&amp;fit=crop&amp;w=1200&amp;h=1600&amp;q=80'"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="pexels-section" aria-label="Pexels">
+      <div class="container">
+        <a class="pexels-link" href="https://www.pexels.com/@yuanframes/" target="_blank" rel="noopener noreferrer">
+          <span>Explore all photos on Pexels</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="social-section" aria-labelledby="social-heading">
+      <div class="container">
+        <h2 class="social-title" id="social-heading">Find me elsewhere</h2>
+        <div class="social-row">
+          <a class="social-link" href="https://x.com/yourusername" data-social="x" target="_blank" rel="noopener noreferrer" aria-label="X profile (opens in a new tab)">
+            <span class="social-icon" style="--social-icon-url: url('https://cdn.simpleicons.org/x')" aria-hidden="true"></span>
+            <span class="social-name">X</span>
+          </a>
+          <a class="social-link" href="https://instagram.com/yourusername" data-social="instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile (opens in a new tab)">
+            <span class="social-icon" style="--social-icon-url: url('https://cdn.simpleicons.org/instagram')" aria-hidden="true"></span>
+            <span class="social-name">Instagram</span>
+          </a>
+          <a class="social-link" href="https://youtube.com/@yourusername" data-social="youtube" target="_blank" rel="noopener noreferrer" aria-label="YouTube channel (opens in a new tab)">
+            <span class="social-icon" style="--social-icon-url: url('https://cdn.simpleicons.org/youtube')" aria-hidden="true"></span>
+            <span class="social-name">YouTube</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer-brand">yuanframes</span>
+      <span class="footer-copy">© <span id="year">2026</span> Yuan</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/motion@10.18.0/dist/motion.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
